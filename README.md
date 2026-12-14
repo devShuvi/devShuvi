@@ -3,7 +3,7 @@
     <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="img/cielo-movil-quieto.webp" />
     <source media="(prefers-reduced-motion: reduce)" srcset="img/cielo-escritorio-quieto.webp" />
     <source media="(max-width: 640px)" srcset="img/cielo-movil.webp" />
-    <img src="img/cielo-escritorio.webp" width="100%" alt="Liliana Caulfield. CEO de Caulfield Labs y fundadora de Ceiba Studio, en Mérida, Yucatán." />
+    <img src="img/cielo-escritorio.webp" width="100%" alt="Liliana Caulfield. CEO de Caulfield Labs y fundador de Ceiba Studio, en México." />
   </picture>
 </a>
 
@@ -21,7 +21,7 @@ Dirijo **[Caulfield Labs](https://caulfieldlabs.com.mx)**, un laboratorio indepe
 <a href="https://caulfieldlabs.com.mx">
   <picture>
     <source media="(max-width: 640px)" srcset="img/laboratorio-movil.webp" />
-    <img src="img/laboratorio-escritorio.webp" width="100%" alt="Caulfield Labs, laboratorio independiente de IA en México: investigación en IA e ingeniería de waifus, con modelos abiertos en hardware propio. Liliana Caulfield (CL-000), streamer y directora del laboratorio. Samantha Caulfield (CL-001), VTuber de IA en español y co-anfitriona de los directos." />
+    <img src="img/laboratorio-escritorio.webp" width="100%" alt="Caulfield Labs, laboratorio independiente de IA en México: investigación en IA e ingeniería de waifus, con modelos abiertos en hardware propio. Liliana Caulfield (CL-000), streamer y director del laboratorio. Samantha Caulfield (CL-001), VTuber de IA en español y co-anfitriona de los directos." />
   </picture>
 </a>
 
