@@ -28,7 +28,7 @@ Dirijo **[Caulfield Labs](https://caulfieldlabs.com.mx)**, un laboratorio indepe
 <a href="https://ceiba-studio.pages.dev">
   <picture>
     <source media="(max-width: 640px)" srcset="img/servicios-movil.png" />
-    <img src="img/servicios-escritorio.png" width="100%" alt="Qué hacemos en Ceiba Studio: páginas web, tiendas en línea, bots de WhatsApp, citas y reservas, menús digitales con QR, IA con tus documentos, lectura de documentos, una sola bandeja de mensajes con Chatwoot y proyectos a la medida." />
+    <img src="img/servicios-escritorio.png" width="100%" alt="Qué hacemos en Ceiba Studio: páginas web, tiendas en línea, bots de WhatsApp, citas y reservas, menús digitales con QR, IA con tus documentos, una sola bandeja de mensajes con Chatwoot y proyectos a la medida." />
   </picture>
 </a>
 
