@@ -3,7 +3,7 @@
     <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="img/cielo-movil-quieto.webp" />
     <source media="(prefers-reduced-motion: reduce)" srcset="img/cielo-escritorio-quieto.webp" />
     <source media="(max-width: 640px)" srcset="img/cielo-movil.webp" />
-    <img src="img/cielo-escritorio.webp" width="100%" alt="Liliana Caulfield. CEO de Caulfield Labs y fundador de Caulfield Studio, en México." />
+    <img src="img/cielo-escritorio.webp" width="100%" alt="devShuvi. CEO de Caulfield Labs y fundador de Caulfield Studio, en México." />
   </picture>
 </a>
 
